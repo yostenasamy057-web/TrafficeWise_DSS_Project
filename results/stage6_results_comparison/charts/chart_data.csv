@@ -1,0 +1,101 @@
+Chart,Item,Series,Value,Source_file
+1_criteria_weights,C1,AHP weight,0.25985507246376816,ahp_weights.csv
+1_criteria_weights,C2,AHP weight,0.25985507246376816,ahp_weights.csv
+1_criteria_weights,C3,AHP weight,0.13826086956521738,ahp_weights.csv
+1_criteria_weights,C4,AHP weight,0.25985507246376816,ahp_weights.csv
+1_criteria_weights,C5,AHP weight,0.08217391304347825,ahp_weights.csv
+2_closeness_coefficients,A1,CC,0.909288402481528,topsis_ranking.csv
+2_closeness_coefficients,A2,CC,0.7385089919116887,topsis_ranking.csv
+2_closeness_coefficients,A3,CC,0.5976215246462622,topsis_ranking.csv
+2_closeness_coefficients,A4,CC,0.33564537826583196,topsis_ranking.csv
+2_closeness_coefficients,A5,CC,0.6816468070589754,topsis_ranking.csv
+3_final_ranking,A1,CC (ordered by rank),0.909288402481528,final_ranking.csv
+3_final_ranking,A2,CC (ordered by rank),0.7385089919116887,final_ranking.csv
+3_final_ranking,A5,CC (ordered by rank),0.6816468070589754,final_ranking.csv
+3_final_ranking,A3,CC (ordered by rank),0.5976215246462622,final_ranking.csv
+3_final_ranking,A4,CC (ordered by rank),0.33564537826583196,final_ranking.csv
+4_distances,A1,S_plus,0.02826335176317343,topsis_ranking.csv
+4_distances,A2,S_plus,0.09196791242959451,topsis_ranking.csv
+4_distances,A5,S_plus,0.12097645927763627,topsis_ranking.csv
+4_distances,A3,S_plus,0.14351730521780828,topsis_ranking.csv
+4_distances,A4,S_plus,0.25407258181811126,topsis_ranking.csv
+4_distances,A1,S_minus,0.2833103889309865,topsis_ranking.csv
+4_distances,A2,S_minus,0.2597379190708711,topsis_ranking.csv
+4_distances,A5,S_minus,0.25903059565410846,topsis_ranking.csv
+4_distances,A3,S_minus,0.21315511641617635,topsis_ranking.csv
+4_distances,A4,S_minus,0.12836260190184898,topsis_ranking.csv
+5_contributions_Sq_to_A_plus,A1,C1,2.4887093610895114e-06,distance_contributions.csv
+5_contributions_Sq_to_A_plus,A2,C1,0.0,distance_contributions.csv
+5_contributions_Sq_to_A_plus,A5,C1,5.959990193917024e-08,distance_contributions.csv
+5_contributions_Sq_to_A_plus,A3,C1,0.0015858276223500098,distance_contributions.csv
+5_contributions_Sq_to_A_plus,A4,C1,0.06376268357895981,distance_contributions.csv
+5_contributions_Sq_to_A_plus,A1,C2,0.0,distance_contributions.csv
+5_contributions_Sq_to_A_plus,A2,C2,0.003095686358058461,distance_contributions.csv
+5_contributions_Sq_to_A_plus,A5,C2,0.012382745432233845,distance_contributions.csv
+5_contributions_Sq_to_A_plus,A3,C2,0.009480539471554037,distance_contributions.csv
+5_contributions_Sq_to_A_plus,A4,C2,0.0007739215895146149,distance_contributions.csv
+5_contributions_Sq_to_A_plus,A1,C3,0.0,distance_contributions.csv
+5_contributions_Sq_to_A_plus,A2,C3,2.125278464839649e-05,distance_contributions.csv
+5_contributions_Sq_to_A_plus,A5,C3,6.508665298571401e-05,distance_contributions.csv
+5_contributions_Sq_to_A_plus,A3,C3,3.5458204942897436e-05,distance_contributions.csv
+5_contributions_Sq_to_A_plus,A4,C3,1.6271663246428418e-05,distance_contributions.csv
+5_contributions_Sq_to_A_plus,A1,C4,0.0003326337866263554,distance_contributions.csv
+5_contributions_Sq_to_A_plus,A2,C4,0.0029937040796372003,distance_contributions.csv
+5_contributions_Sq_to_A_plus,A5,C4,0.0003326337866263554,distance_contributions.csv
+5_contributions_Sq_to_A_plus,A3,C4,0.005322140586021691,distance_contributions.csv
+5_contributions_Sq_to_A_plus,A4,C4,0.0,distance_contributions.csv
+5_contributions_Sq_to_A_plus,A1,C5,0.0004636945569014338,distance_contributions.csv
+5_contributions_Sq_to_A_plus,A2,C5,0.002347453694313507,distance_contributions.csv
+5_contributions_Sq_to_A_plus,A5,C5,0.0018547782276057345,distance_contributions.csv
+5_contributions_Sq_to_A_plus,A3,C5,0.004173251012112902,distance_contributions.csv
+5_contributions_Sq_to_A_plus,A4,C5,0.0,distance_contributions.csv
+5_contributions_Sq_to_A_minus,A1,C1,0.06296846208376435,distance_contributions.csv
+5_contributions_Sq_to_A_minus,A2,C1,0.06376268357895981,distance_contributions.csv
+5_contributions_Sq_to_A_minus,A5,C1,0.0636394508483836,distance_contributions.csv
+5_contributions_Sq_to_A_minus,A3,C1,0.04523715869635106,distance_contributions.csv
+5_contributions_Sq_to_A_minus,A4,C1,0.0,distance_contributions.csv
+5_contributions_Sq_to_A_minus,A1,C2,0.012382745432233845,distance_contributions.csv
+5_contributions_Sq_to_A_minus,A2,C2,0.0030956863580584616,distance_contributions.csv
+5_contributions_Sq_to_A_minus,A5,C2,0.0,distance_contributions.csv
+5_contributions_Sq_to_A_minus,A3,C2,0.0001934803973786539,distance_contributions.csv
+5_contributions_Sq_to_A_minus,A4,C2,0.006965294305631539,distance_contributions.csv
+5_contributions_Sq_to_A_minus,A1,C3,6.508665298571401e-05,distance_contributions.csv
+5_contributions_Sq_to_A_minus,A2,C3,1.1954691364722919e-05,distance_contributions.csv
+5_contributions_Sq_to_A_minus,A5,C3,0.0,distance_contributions.csv
+5_contributions_Sq_to_A_minus,A3,C3,4.464560663986067e-06,distance_contributions.csv
+5_contributions_Sq_to_A_minus,A4,C3,1.6271663246428587e-05,distance_contributions.csv
+5_contributions_Sq_to_A_minus,A1,C4,0.0029937040796372016,distance_contributions.csv
+5_contributions_Sq_to_A_minus,A2,C4,0.0003326337866263559,distance_contributions.csv
+5_contributions_Sq_to_A_minus,A5,C4,0.0029937040796372016,distance_contributions.csv
+5_contributions_Sq_to_A_minus,A3,C4,0.0,distance_contributions.csv
+5_contributions_Sq_to_A_minus,A4,C4,0.005322140586021691,distance_contributions.csv
+5_contributions_Sq_to_A_minus,A1,C5,0.0018547782276057338,distance_contributions.csv
+5_contributions_Sq_to_A_minus,A2,C5,0.0002608281882570564,distance_contributions.csv
+5_contributions_Sq_to_A_minus,A5,C5,0.00046369455690143345,distance_contributions.csv
+5_contributions_Sq_to_A_minus,A3,C5,0.0,distance_contributions.csv
+5_contributions_Sq_to_A_minus,A4,C5,0.004173251012112902,distance_contributions.csv
+6_rank_heatmap,A1,C1,3.0,performance_ranks_matrix.csv
+6_rank_heatmap,A1,C2,1.0,performance_ranks_matrix.csv
+6_rank_heatmap,A1,C3,1.0,performance_ranks_matrix.csv
+6_rank_heatmap,A1,C4,2.0,performance_ranks_matrix.csv
+6_rank_heatmap,A1,C5,2.0,performance_ranks_matrix.csv
+6_rank_heatmap,A2,C1,1.0,performance_ranks_matrix.csv
+6_rank_heatmap,A2,C2,3.0,performance_ranks_matrix.csv
+6_rank_heatmap,A2,C3,3.0,performance_ranks_matrix.csv
+6_rank_heatmap,A2,C4,4.0,performance_ranks_matrix.csv
+6_rank_heatmap,A2,C5,4.0,performance_ranks_matrix.csv
+6_rank_heatmap,A3,C1,4.0,performance_ranks_matrix.csv
+6_rank_heatmap,A3,C2,4.0,performance_ranks_matrix.csv
+6_rank_heatmap,A3,C3,4.0,performance_ranks_matrix.csv
+6_rank_heatmap,A3,C4,5.0,performance_ranks_matrix.csv
+6_rank_heatmap,A3,C5,5.0,performance_ranks_matrix.csv
+6_rank_heatmap,A4,C1,5.0,performance_ranks_matrix.csv
+6_rank_heatmap,A4,C2,2.0,performance_ranks_matrix.csv
+6_rank_heatmap,A4,C3,2.0,performance_ranks_matrix.csv
+6_rank_heatmap,A4,C4,1.0,performance_ranks_matrix.csv
+6_rank_heatmap,A4,C5,1.0,performance_ranks_matrix.csv
+6_rank_heatmap,A5,C1,2.0,performance_ranks_matrix.csv
+6_rank_heatmap,A5,C2,5.0,performance_ranks_matrix.csv
+6_rank_heatmap,A5,C3,5.0,performance_ranks_matrix.csv
+6_rank_heatmap,A5,C4,2.0,performance_ranks_matrix.csv
+6_rank_heatmap,A5,C5,3.0,performance_ranks_matrix.csv

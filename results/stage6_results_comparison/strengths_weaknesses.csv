@@ -1,0 +1,6 @@
+Alt_ID,Alternative,Strengths,N_strengths,Weaknesses,N_weaknesses,Best_on,Worst_on
+A1,Smart Traffic Lights,C2 Traffic Reduction (rank 1); C3 Travel Time (rank 1); C4 Safety (rank 2); C5 CO2 Emission Reduction (rank 2),4,none,0,"C2, C3",none
+A2,Alternative Routes,C1 Implementation Cost (rank 1),1,C4 Safety (rank 4); C5 CO2 Emission Reduction (rank 4),2,C1,none
+A3,Road Expansion,none,0,C1 Implementation Cost (rank 4); C2 Traffic Reduction (rank 4); C3 Travel Time (rank 4); C4 Safety (rank 5); C5 CO2 Emission Reduction (rank 5),5,none,"C4, C5"
+A4,BRT-Based Dedicated Bus Lanes Package,C2 Traffic Reduction (rank 2); C3 Travel Time (rank 2); C4 Safety (rank 1); C5 CO2 Emission Reduction (rank 1),4,C1 Implementation Cost (rank 5),1,"C4, C5",C1
+A5,Smart Traffic Monitoring,C1 Implementation Cost (rank 2); C4 Safety (rank 2),2,C2 Traffic Reduction (rank 5); C3 Travel Time (rank 5),2,none,"C2, C3"

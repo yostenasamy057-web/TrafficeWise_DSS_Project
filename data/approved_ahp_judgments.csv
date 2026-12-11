@@ -1,0 +1,11 @@
+row,col,value,note
+C1,C2,1,Cost vs Traffic Reduction: equal
+C1,C3,2,Cost vs Travel Time: cost slightly more important
+C1,C4,1,Cost vs Safety: equal
+C1,C5,3,Cost vs CO2 Reduction: cost moderately more important
+C2,C3,2,Traffic Reduction vs Travel Time: slightly more important
+C2,C4,1,Traffic Reduction vs Safety: equal
+C2,C5,3,Traffic Reduction vs CO2 Reduction: moderately more important
+C3,C4,0.5,Travel Time vs Safety: safety slightly more important (1/2)
+C3,C5,2,Travel Time vs CO2 Reduction: travel time slightly more important
+C4,C5,3,Safety vs CO2 Reduction: safety moderately more important

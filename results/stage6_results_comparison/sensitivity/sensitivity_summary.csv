@@ -1,0 +1,6 @@
+Set,Scenarios,Top_alt_changed,Top_alt_unchanged,Share_top_unchanged,Top_alternatives_seen,Full_order_changed,Max_rank_positions_moved,Smallest_top_margin,Scenario_of_smallest_margin,Note
+"A (one-at-a-time, +/-25% and +/-50%)",20,0,20,1.0,A1,3,4,0.10913070215562448,A_C2_minus50,
+B within +/-50% of baseline weight,20,0,20,1.0,A1,2,2,0.12480165823863676,B_C2_w0.15,overlaps the range tested in Set A
+B exploratory (extreme weights),65,8,57,0.8769230769230769,"A1, A4",34,8,0.001664233255534775,B_C4_w0.80,weights far outside the AHP-approved range; exploratory only
+C (named perspectives),6,0,6,1.0,A1,3,6,0.06491776220030177,C_focus_C5,
+All scenarios (A + B + C),111,8,103,0.9279279279279279,"A1, A4",42,8,0.001664233255534775,B_C4_w0.80,

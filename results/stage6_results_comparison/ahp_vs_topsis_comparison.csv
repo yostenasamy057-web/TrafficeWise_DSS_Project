@@ -1,0 +1,15 @@
+Scope,Aspect,AHP,TOPSIS
+General,Full name,Analytic Hierarchy Process,Technique for Order Preference by Similarity to Ideal Solution
+General,Family,"Multi-criteria decision-making (MCDM): weighting method (it can also compare alternatives, but see 'Our project' rows)",Multi-criteria decision-making (MCDM): ranking method
+General,Question it answers,"Which criteria matter more than others, and by how much?","Which alternative performs best, given the criteria and their weights?"
+General,Kind of information used,Human judgments about importance (subjective preferences),Performance data of each alternative on each criterion
+General,Core calculation,"Pairwise comparison on Saaty's 1-9 scale, reciprocal matrix, normalization, priority vector, consistency check","Vector normalization, weighting, ideal best/worst solutions, Euclidean distances, closeness coefficient"
+General,Output,A priority vector (weights that sum to 1) and a Consistency Ratio,A score (CC) for every alternative and a ranking
+General,Built-in quality check,Yes: Consistency Ratio (CR),No built-in check; the analyst validates the calculation
+General,Needs the other method?,No. It does not need the decision matrix,"Yes. It needs weights from somewhere (AHP, experts, or equal weights)"
+General,Main weakness,Depends on subjective judgments; many judgments needed if there are many criteria,Depends on the data and the weights; vector normalization lets one extreme value dominate a column
+Our project,What AHP does here,Gives weights to the 5 criteria C1-C5 from 10 approved pairwise judgments (written from the viewpoint of a hypothetical traffic authority),-
+Our project,What TOPSIS does here,-,Ranks the 5 alternatives A1-A5 using the 5x5 decision matrix and the AHP weights
+Our project,Inputs,10 approved judgments (Saaty scale),"5x5 decision matrix (Base values, literature-informed estimates) + AHP weights + criterion types (Cost/Benefit)"
+Our project,Role in the DSS,Step 1: decide how much each criterion counts,Step 2: use those weights to find and rank the best alternative
+Our project,Design choice,AHP is used for the criteria only; it is not used to compare alternatives pairwise,TOPSIS handles the alternatives because we have numerical data for them

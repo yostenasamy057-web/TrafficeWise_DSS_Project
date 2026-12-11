@@ -1,0 +1,6 @@
+﻿Code,Alternative,Implementation Cost (EGP),Traffic Reduction,Travel Time (min),Safety (1-10),CO2 Emission Reduction
+A,Smart Traffic Lights,25200000,0.12,29.8,7,0.08
+B,Alternative Routes,17500000,0.08,32.2,5,0.03
+C,Road Expansion,211871069,0.05,32.9,4,0.0
+D,Dedicated Bus Lanes,1250000000,0.1,31.9,8,0.12
+E,Smart Traffic Monitoring,18691589,0.04,34.0,7,0.04
