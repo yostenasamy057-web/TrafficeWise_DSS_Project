@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrafficWise DSS</title>
+<link rel="icon" href="/static/assets/logo.png">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <img src="/static/assets/logo.png" alt="TrafficWise logo">
+    </div>
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <button class="nav-item active" data-view="dashboard"><svg class="ic" data-icon="dashboard"></svg><span>Dashboard</span></button>
+      <button class="nav-item" data-view="problem"><svg class="ic" data-icon="problem"></svg><span>Problem &amp; Alternatives</span></button>
+      <button class="nav-item" data-view="matrix"><svg class="ic" data-icon="table"></svg><span>Decision Matrix</span></button>
+      <button class="nav-item" data-view="ahp"><svg class="ic" data-icon="ahp"></svg><span>AHP Analysis</span></button>
+      <button class="nav-item" data-view="topsis"><svg class="ic" data-icon="topsis"></svg><span>TOPSIS Analysis</span></button>
+      <button class="nav-item" data-view="results"><svg class="ic" data-icon="award"></svg><span>Results &amp; Recommendation</span></button>
+      <button class="nav-item" data-view="compare"><svg class="ic" data-icon="compare"></svg><span>Baseline vs Modified Results</span></button>
+    </nav>
+    <div class="side-foot">
+      <strong>Smart Decisions.<br>Smarter Cities.</strong>
+      <span>Multi-criteria decision support for traffic congestion strategy.</span>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <h1>TrafficWise &ndash; Smart Traffic Management DSS</h1>
+        <p>Using AHP and TOPSIS to Select the Best Traffic Congestion Reduction Strategy</p>
+      </div>
+      <div class="top-actions">
+        <span class="chip" id="statusChip">Loading baseline&hellip;</span>
+        <button class="btn btn-primary btn-sm" id="calcTop" type="button"><svg class="ic" data-icon="calculator"></svg>Calculate</button>
+      </div>
+    </header>
+
+    <div class="banner" id="banner" role="alert" hidden></div>
+
+    <!-- ============ DASHBOARD ============ -->
+    <section class="view active" id="view-dashboard">
+      <div class="kpis">
+        <div class="kpi"><span class="kpi-ic blue"><svg class="ic" data-icon="car"></svg></span><div><b>5</b><span>Alternatives</span></div></div>
+        <div class="kpi"><span class="kpi-ic blue"><svg class="ic" data-icon="scale"></svg></span><div><b>5</b><span>Criteria</span></div></div>
+        <div class="kpi"><span class="kpi-ic green"><svg class="ic" data-icon="check"></svg></span><div><b>AHP + TOPSIS</b><span>Methods</span></div></div>
+        <div class="kpi"><span class="kpi-ic blue"><svg class="ic" data-icon="building"></svg></span><div><b>Dynamic Analysis</b><span>&amp; Recommendation</span></div></div>
+      </div>
+
+      <div class="grid-inputs">
+        <section class="panel">
+          <div class="panel-h"><h2>Decision Matrix Input</h2><button class="btn btn-ghost btn-xs" data-reset="matrix" type="button"><svg class="ic" data-icon="reset"></svg>Reset to Baseline</button></div>
+          <div class="panel-b flush"><div class="tscroll" data-matrix-input></div></div>
+        </section>
+        <section class="panel">
+          <div class="panel-h"><h2>AHP Pairwise Comparison Matrix</h2><button class="btn btn-ghost btn-xs" data-reset="pairwise" type="button"><svg class="ic" data-icon="reset"></svg>Reset to Baseline</button></div>
+          <div class="panel-b flush"><div class="tscroll" data-pairwise-input></div></div>
+        </section>
+      </div>
+
+      <div class="calc-row">
+        <button class="btn btn-primary btn-lg" id="calcMain" type="button"><svg class="ic" data-icon="calculator"></svg><span>Calculate</span></button>
+        <p class="hint">Edit any value above, then press Calculate. Pairwise cells accept decimals or fractions (e.g. 1/3); the mirrored cell updates automatically.</p>
+      </div>
+
+      <div class="grid-results">
+        <section class="panel">
+          <div class="panel-h"><h2>AHP Results</h2></div>
+          <div class="panel-b" id="dashAhp"></div>
+        </section>
+        <section class="panel">
+          <div class="panel-h"><h2>TOPSIS Results</h2></div>
+          <div class="panel-b" id="dashTopsis"></div>
+        </section>
+        <section class="panel">
+          <div class="panel-h"><h2>Key Visualizations</h2></div>
+          <div class="panel-b viz" id="dashViz"></div>
+        </section>
+      </div>
+
+      <section class="panel">
+        <div class="panel-h"><h2>Final Recommendation</h2></div>
+        <div class="panel-b" id="dashReco"></div>
+      </section>
+    </section>
+
+    <!-- ============ PROBLEM ============ -->
+    <section class="view" id="view-problem">
+      <section class="panel"><div class="panel-h"><h2>Problem Definition</h2></div>
+        <div class="panel-b prose">
+          <p>Traffic congestion on a busy urban corridor must be reduced, but budget is limited and several strategies compete. The decision-maker needs a transparent, repeatable way to choose between them when the criteria conflict: the cheapest option is not the fastest, and the safest is not the cheapest.</p>
+          <p>TrafficWise compares five alternatives on five criteria. <b>AHP</b> turns the decision-maker's pairwise judgments into criteria weights and checks that those judgments are consistent. <b>TOPSIS</b> then ranks the alternatives by how close each is to the ideal solution and how far from the worst one.</p>
+          <p class="note">Baseline data are literature-informed estimates for a hypothetical Greater Cairo corridor, not field measurements. Results are conditional on the inputs you enter.</p>
+        </div>
+      </section>
+      <div class="two-col">
+        <section class="panel"><div class="panel-h"><h2>Alternatives</h2></div><div class="panel-b flush" id="probAlts"></div></section>
+        <section class="panel"><div class="panel-h"><h2>Criteria</h2></div><div class="panel-b flush" id="probCrit"></div></section>
+      </div>
+      <section class="panel"><div class="panel-h"><h2>How the method works</h2></div>
+        <div class="panel-b steps">
+          <div><b>1</b><h3>Enter inputs</h3><p>Scores for each alternative on each criterion, and pairwise importance judgments between criteria (Saaty 1&ndash;9 scale).</p></div>
+          <div><b>2</b><h3>AHP</h3><p>Normalise the pairwise matrix, average rows to get weights, and test consistency (CR must be below 0.10).</p></div>
+          <div><b>3</b><h3>TOPSIS</h3><p>Normalise and weight the decision matrix, find ideal and anti-ideal solutions, compute closeness coefficients.</p></div>
+          <div><b>4</b><h3>Recommend</h3><p>Rank alternatives by closeness coefficient and test how stable the winner is when weights change.</p></div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ============ DECISION MATRIX ============ -->
+    <section class="view" id="view-matrix">
+      <section class="panel">
+        <div class="panel-h"><h2>Decision Matrix Input</h2><button class="btn btn-ghost btn-xs" data-reset="matrix" type="button"><svg class="ic" data-icon="reset"></svg>Reset to Baseline</button></div>
+        <div class="panel-b flush"><div class="tscroll" data-matrix-input></div></div>
+        <div class="panel-f"><button class="btn btn-primary btn-sm" data-calc type="button"><svg class="ic" data-icon="calculator"></svg>Calculate</button><span class="hint">Cost is entered in millions of EGP; traffic reduction and CO&#8322; reduction in percent.</span></div>
+      </section>
+      <section class="panel"><div class="panel-h"><h2>Normalised Matrix (r<sub>ij</sub>)</h2></div><div class="panel-b flush"><div class="tscroll" id="mxNorm"></div></div></section>
+      <section class="panel"><div class="panel-h"><h2>Weighted Normalised Matrix (v<sub>ij</sub>) with Ideal Solutions</h2></div><div class="panel-b flush"><div class="tscroll" id="mxWeighted"></div></div></section>
+    </section>
+
+    <!-- ============ AHP ============ -->
+    <section class="view" id="view-ahp">
+      <section class="panel">
+        <div class="panel-h"><h2>AHP Pairwise Comparison Matrix</h2><button class="btn btn-ghost btn-xs" data-reset="pairwise" type="button"><svg class="ic" data-icon="reset"></svg>Reset to Baseline</button></div>
+        <div class="panel-b flush"><div class="tscroll" data-pairwise-input></div></div>
+        <div class="panel-f"><button class="btn btn-primary btn-sm" data-calc type="button"><svg class="ic" data-icon="calculator"></svg>Calculate</button>
+          <span class="hint">Scale: 1 equal, 3 moderate, 5 strong, 7 very strong, 9 extreme; 1/3, 1/5&hellip; for the reverse.</span></div>
+      </section>
+      <div class="two-col">
+        <section class="panel"><div class="panel-h"><h2>Criteria Weights</h2></div><div class="panel-b" id="ahpWeights"></div></section>
+        <section class="panel"><div class="panel-h"><h2>Consistency Check</h2></div><div class="panel-b" id="ahpConsistency"></div></section>
+      </div>
+      <section class="panel"><div class="panel-h"><h2>Normalised Pairwise Matrix</h2></div><div class="panel-b flush"><div class="tscroll" id="ahpNorm"></div></div></section>
+    </section>
+
+    <!-- ============ TOPSIS ============ -->
+    <section class="view" id="view-topsis">
+      <section class="panel"><div class="panel-h"><h2>Ideal Solutions</h2></div><div class="panel-b flush"><div class="tscroll" id="tpIdeal"></div></div></section>
+      <div class="two-col">
+        <section class="panel"><div class="panel-h"><h2>Distances and Closeness Coefficient</h2></div><div class="panel-b flush"><div class="tscroll" id="tpTable"></div></div></section>
+        <section class="panel"><div class="panel-h"><h2>Closeness Coefficient Ranking</h2></div><div class="panel-b" id="tpChart"></div></section>
+      </div>
+      <section class="panel"><div class="panel-h"><h2>Weighted Normalised Matrix</h2></div><div class="panel-b flush"><div class="tscroll" id="tpWeighted"></div></div></section>
+      <p class="formula">S<sup>+</sup> = distance to the positive ideal &nbsp;|&nbsp; S<sup>&minus;</sup> = distance to the negative ideal &nbsp;|&nbsp; CC = S<sup>&minus;</sup> / (S<sup>+</sup> + S<sup>&minus;</sup>). A higher CC is better.</p>
+    </section>
+
+    <!-- ============ RESULTS ============ -->
+    <section class="view" id="view-results">
+      <section class="panel"><div class="panel-h"><h2>Final Recommendation</h2></div><div class="panel-b" id="resReco"></div></section>
+      <div class="two-col">
+        <section class="panel"><div class="panel-h"><h2>Final Ranking</h2></div><div class="panel-b flush"><div class="tscroll" id="resRank"></div></div></section>
+        <section class="panel"><div class="panel-h"><h2>Alternatives Ranking</h2></div><div class="panel-b" id="resChart"></div></section>
+      </div>
+      <section class="panel"><div class="panel-h"><h2>Strengths and Weaknesses by Alternative</h2></div><div class="panel-b flush"><div class="tscroll" id="resSW"></div></div></section>
+      <div class="two-col">
+        <section class="panel"><div class="panel-h"><h2>Sensitivity: Named Weight Perspectives</h2></div><div class="panel-b flush"><div class="tscroll" id="resPersp"></div></div></section>
+        <section class="panel"><div class="panel-h"><h2>Sensitivity: Winner Stability</h2></div><div class="panel-b flush"><div class="tscroll" id="resSens"></div></div></section>
+      </div>
+    </section>
+
+    <!-- ============ COMPARE ============ -->
+    <section class="view" id="view-compare">
+      <div id="cmpStatus"></div>
+      <div class="two-col">
+        <section class="panel"><div class="panel-h"><h2>Criteria Weights</h2></div><div class="panel-b flush"><div class="tscroll" id="cmpWeights"></div></div></section>
+        <section class="panel"><div class="panel-h"><h2>Closeness Coefficient by Alternative</h2></div><div class="panel-b" id="cmpChart"></div></section>
+      </div>
+      <section class="panel"><div class="panel-h"><h2>Ranking</h2></div><div class="panel-b flush"><div class="tscroll" id="cmpRank"></div></div></section>
+      <section class="panel"><div class="panel-h"><h2>Inputs Changed from Baseline</h2></div><div class="panel-b flush"><div class="tscroll" id="cmpChanges"></div></div></section>
+    </section>
+
+    <footer class="foot">TrafficWise DSS &middot; AHP + TOPSIS &middot; All values are recalculated by the project backend from the inputs shown.</footer>
+  </main>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

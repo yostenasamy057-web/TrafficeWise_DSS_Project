@@ -1,2 +1,2 @@
 Alt_ID,Alternative,CC,S_plus,S_minus,Runner_up_ID,Runner_up_CC,CC_margin_over_runner_up,Selection_rule
-A1,Smart Traffic Lights,0.909288402481528,0.02826335176317343,0.2833103889309865,A2,0.7385089919116887,0.17077941056983925,Highest TOPSIS Closeness Coefficient (CC = S- / (S+ + S-))
+A1,Smart Traffic Lights,0.909288402481528,0.0282633517631734,0.2833103889309865,A2,0.7385089919116887,0.17077941056983925,Highest TOPSIS Closeness Coefficient (CC = S- / (S+ + S-))

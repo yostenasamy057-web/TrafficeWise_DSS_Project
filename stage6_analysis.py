@@ -96,8 +96,8 @@ def task_6_3_contributions(X, w, alt_names):
                 Alt_ID=a, Alternative=alt_names[a], Criterion_ID=c, Criterion=cfg.CRITERIA_NAMES[j],
                 Type=cfg.CRITERIA_TYPES[j], Weight=wv[j], Weight_squared=wv[j] ** 2,
                 Weighted_value=V[i, j], A_plus=Ap[j], A_minus=Am[j],
-                Diff_to_A_plus=d_plus[i, j], Sq_to_A_plus=sq_plus[i, j], Share_of_S_plus_sq=sq_plus[i, j] / tot_plus[i],
-                Diff_to_A_minus=d_minus[i, j], Sq_to_A_minus=sq_minus[i, j], Share_of_S_minus_sq=sq_minus[i, j] / tot_minus[i],
+                Diff_to_A_plus=d_plus[i, j], Sq_to_A_plus=sq_plus[i, j], Share_of_S_plus_sq=(sq_plus[i, j] / tot_plus[i] if tot_plus[i] > 0 else 0.0),
+                Diff_to_A_minus=d_minus[i, j], Sq_to_A_minus=sq_minus[i, j], Share_of_S_minus_sq=(sq_minus[i, j] / tot_minus[i] if tot_minus[i] > 0 else 0.0),
                 Norm_gap_to_best=d_plus[i, j] / wv[j], Norm_gap_to_worst=d_minus[i, j] / wv[j]))
     long = pd.DataFrame(rows)
     tot = []
@@ -136,16 +136,16 @@ def _frac(v):
     f = Fraction(float(v)).limit_denominator(9)
     return str(f.numerator) if f.denominator == 1 else f"{f.numerator}/{f.denominator}"
 
-def task_6_4_build(A_df, X, rk):
+def task_6_4_build(A_df, X, rk, focus_alt="A1"):
     """Re-run the Stage 5 AHP and TOPSIS functions on the approved inputs and build:
-       trace  - for each criterion: AHP pairwise row -> normalized row -> weight -> A1's raw value -> normalized -> weighted
+       trace  - for each criterion: AHP pairwise row -> normalized row -> weight -> raw value of focus_alt (default A1) -> normalized -> weighted
        crcc   - CR (AHP) versus CC (TOPSIS): what each measures, with our actual values
        facts  - the numbers the report quotes"""
     A = A_df.to_numpy(float)
     ahp = run_ahp(A)                                                    # Stage 5 AHP function
     w = ahp["weights"]
     t = run_topsis(X.to_numpy(), w, cfg.CRITERIA_TYPES)                 # Stage 5 TOPSIS function
-    i = list(X.index).index("A1")
+    i = list(X.index).index(focus_alt)
     rows = []
     for j, c in enumerate(cfg.CRITERIA_IDS):
         rows.append(dict(
@@ -154,8 +154,8 @@ def task_6_4_build(A_df, X, rk):
             AHP_column_sums=" | ".join(f"{v:.4f}" for v in ahp["col_sums"]) if j == 0 else "",
             AHP_normalized_row=" | ".join(f"{v:.6f}" for v in ahp["Anorm"][j]),
             AHP_weight=w[j],
-            A1_raw_value=X.iloc[i, j], TOPSIS_vector_length=t["denom"][j],
-            A1_normalized_r=t["R"][i, j], A1_weighted_v=t["V"][i, j],
+            **{f"{focus_alt}_raw_value": X.iloc[i, j]}, TOPSIS_vector_length=t["denom"][j],
+            **{f"{focus_alt}_normalized_r": t["R"][i, j], f"{focus_alt}_weighted_v": t["V"][i, j]},
             Check_v_equals_w_times_r=bool(np.isclose(t["V"][i, j], w[j] * t["R"][i, j], atol=1e-15, rtol=0))))
     trace = pd.DataFrame(rows)
     CC = dict(zip(X.index, t["CC"]))

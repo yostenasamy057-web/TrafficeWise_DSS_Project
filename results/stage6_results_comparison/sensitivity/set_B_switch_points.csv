@@ -1,11 +1,11 @@
 Criterion,Baseline_weight,Direction,Scan_range,First_top_change_weight,New_top_alt,Top_change_relative_to_baseline,Top_change_class,First_order_change_weight,Order_change_relative_to_baseline,Pair_swapped,New_order_after_change
-C1,0.25985507246376816,decrease,"0.00-0.80, step 0.001",,none (A1 stays first across the scanned range),,no change in range,0.1669056387629781,-0.3576972072144179,A3 and A4,A1 > A2 > A5 > A4 > A3
-C1,0.25985507246376816,increase,"0.00-0.80, step 0.001",,none (A1 stays first across the scanned range),,no change in range,,,none,no change in range
-C2,0.25985507246376816,decrease,"0.00-0.80, step 0.001",,none (A1 stays first across the scanned range),,no change in range,0.17244020289106404,-0.3363985499451524,A2 and A5,A1 > A5 > A2 > A3 > A4
-C2,0.25985507246376816,increase,"0.00-0.80, step 0.001",,none (A1 stays first across the scanned range),,no change in range,0.4548252522401618,0.750303536228174,A3 and A4,A1 > A2 > A5 > A4 > A3
-C3,0.13826086956521738,decrease,"0.00-0.80, step 0.001",,none (A1 stays first across the scanned range),,no change in range,,,none,no change in range
-C3,0.13826086956521738,increase,"0.00-0.80, step 0.001",,none (A1 stays first across the scanned range),,no change in range,,,none,no change in range
-C4,0.25985507246376816,decrease,"0.00-0.80, step 0.001",,none (A1 stays first across the scanned range),,no change in range,,,none,no change in range
-C4,0.25985507246376816,increase,"0.00-0.80, step 0.001",0.7986920447352186,A4,2.0736057493993347,exploratory (extreme),0.37589536795052847,0.4465577461565231,A2 and A5,A1 > A5 > A2 > A3 > A4
-C5,0.08217391304347825,decrease,"0.00-0.80, step 0.001",,none (A1 stays first across the scanned range),,no change in range,,,none,no change in range
-C5,0.08217391304347825,increase,"0.00-0.80, step 0.001",0.4563807841728259,A4,4.553840230674601,exploratory (extreme),0.21666978995443348,1.636722311614799,A3 and A4,A1 > A2 > A5 > A4 > A3
+C1,0.2598550724637681,decrease,"0.00-0.80, step 0.001",,none (A1 stays first across the scanned range),,no change in range,0.16690563876297798,-0.3576972072144182,A3 and A4,A1 > A2 > A5 > A4 > A3
+C1,0.2598550724637681,increase,"0.00-0.80, step 0.001",,none (A1 stays first across the scanned range),,no change in range,,,none,no change in range
+C2,0.2598550724637681,decrease,"0.00-0.80, step 0.001",,none (A1 stays first across the scanned range),,no change in range,0.17244020289106415,-0.33639854994515184,A2 and A5,A1 > A5 > A2 > A3 > A4
+C2,0.2598550724637681,increase,"0.00-0.80, step 0.001",,none (A1 stays first across the scanned range),,no change in range,0.4548252522401617,0.7503035362281738,A3 and A4,A1 > A2 > A5 > A4 > A3
+C3,0.1382608695652173,decrease,"0.00-0.80, step 0.001",,none (A1 stays first across the scanned range),,no change in range,,,none,no change in range
+C3,0.1382608695652173,increase,"0.00-0.80, step 0.001",,none (A1 stays first across the scanned range),,no change in range,,,none,no change in range
+C4,0.2598550724637681,decrease,"0.00-0.80, step 0.001",,none (A1 stays first across the scanned range),,no change in range,,,none,no change in range
+C4,0.2598550724637681,increase,"0.00-0.80, step 0.001",0.7986920447352184,A4,2.0736057493993347,exploratory (extreme),0.37589536795052825,0.44655774615652266,A2 and A5,A1 > A5 > A2 > A3 > A4
+C5,0.0821739130434782,decrease,"0.00-0.80, step 0.001",,none (A1 stays first across the scanned range),,no change in range,,,none,no change in range
+C5,0.0821739130434782,increase,"0.00-0.80, step 0.001",0.4563807841728259,A4,4.553840230674606,exploratory (extreme),0.21666978995443348,1.6367223116148009,A3 and A4,A1 > A2 > A5 > A4 > A3
