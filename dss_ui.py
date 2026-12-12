@@ -148,6 +148,49 @@ section[data-testid="stSidebar"] [data-testid="stMetric"] svg {
     fill:#172b45 !important;
 }
 
+/* FORCE AHP pairwise selectbox contrast across Streamlit/BaseWeb versions */
+html body .stApp [data-testid="stSelectbox"] div[role="combobox"],
+html body .stApp [data-testid="stSelectbox"] div[role="combobox"] *,
+html body .stApp [data-testid="stSelectbox"] [data-baseweb="select"],
+html body .stApp [data-testid="stSelectbox"] [data-baseweb="select"] *,
+html body .stApp [data-testid="stSelectbox"] input,
+html body .stApp [data-testid="stSelectbox"] span {
+    color: #172b45 !important;
+    -webkit-text-fill-color: #172b45 !important;
+    opacity: 1 !important;
+    text-shadow: none !important;
+}
+html body .stApp [data-testid="stSelectbox"] div[role="combobox"],
+html body .stApp [data-testid="stSelectbox"] [data-baseweb="select"] > div,
+html body .stApp [data-testid="stSelectbox"] select {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    border: 1px solid #cbd6e4 !important;
+    border-radius: 8px !important;
+}
+html body .stApp [data-testid="stSelectbox"] div[role="combobox"] > div,
+html body .stApp [data-testid="stSelectbox"] [data-baseweb="select"] > div > div {
+    background: transparent !important;
+    background-color: transparent !important;
+}
+/* The opened option list is white with dark readable labels. */
+html body .stApp [data-baseweb="popover"],
+html body .stApp [data-baseweb="popover"] *,
+html body .stApp ul[role="listbox"],
+html body .stApp li[role="option"],
+html body .stApp li[role="option"] * {
+    background-color: #ffffff !important;
+    color: #172b45 !important;
+    -webkit-text-fill-color: #172b45 !important;
+}
+html body .stApp li[role="option"][aria-selected="true"],
+html body .stApp li[role="option"]:hover,
+html body .stApp li[role="option"][aria-selected="true"] * {
+    background-color: #eaf1fb !important;
+    color: #102b50 !important;
+    -webkit-text-fill-color: #102b50 !important;
+}
+
 </style>
 """
 
