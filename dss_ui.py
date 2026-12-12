@@ -60,6 +60,58 @@ table.crit th { background:#F2F5FA; text-align:left; padding:8px; border-bottom:
 table.crit td { padding:8px; border-bottom:1px solid #E6EAF1; vertical-align:top; }
 .small { font-size:.85rem; color:#5B6675; }
 @media(max-width:800px) { .top-header { align-items:flex-start; flex-direction:column; } .top-header h1 { font-size:1.2rem; } .recommendation { align-items:flex-start; flex-wrap:wrap; } .recommendation-score { margin-left:0; } }
+
+/* --- Contrast fixes: widgets and sidebar result cards --- */
+[data-testid="stWidgetLabel"] p,
+[data-testid="stWidgetLabel"] label,
+.stSelectbox label,
+.stSlider label,
+.stNumberInput label,
+.stTextInput label,
+.stCaption,
+.stMarkdown p,
+.stMarkdown li { color:#172b45; }
+
+/* Selectbox closed state and dropdown menu: readable dark text on white */
+div[data-baseweb="select"] > div {
+    background:#ffffff !important;
+    border:1px solid #cbd6e4 !important;
+    color:#172b45 !important;
+}
+div[data-baseweb="select"] input,
+div[data-baseweb="select"] span,
+div[data-baseweb="select"] div,
+ul[role="listbox"],
+li[role="option"] {
+    color:#172b45 !important;
+}
+ul[role="listbox"] {
+    background:#ffffff !important;
+    border:1px solid #d8e1ec !important;
+}
+li[role="option"]:hover,
+li[role="option"][aria-selected="true"] {
+    background:#eaf1fb !important;
+    color:#102b50 !important;
+}
+
+/* Sidebar has a dark background, but white metric cards need dark typography */
+section[data-testid="stSidebar"] [data-testid="stMetric"] {
+    background:#ffffff !important;
+    border:1px solid #dce5ef !important;
+    border-radius:10px !important;
+}
+section[data-testid="stSidebar"] [data-testid="stMetric"] *,
+section[data-testid="stSidebar"] [data-testid="stMetric"] label,
+section[data-testid="stSidebar"] [data-testid="stMetricLabel"],
+section[data-testid="stSidebar"] [data-testid="stMetricValue"],
+section[data-testid="stSidebar"] [data-testid="stMetricDelta"] {
+    color:#172b45 !important;
+}
+section[data-testid="stSidebar"] [data-testid="stMetric"] svg {
+    fill:#172b45 !important;
+}
+
 </style>
 """
 
