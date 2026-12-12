@@ -32,8 +32,24 @@ st.markdown("""<style>
 /* Improve contrast for values, tables, numeric fields and chart labels. */
 :root { --gdg-text-dark:#172b45; --gdg-text-medium:#263b55; --gdg-text-light:#42566f; }
 .stApp, .stApp [data-testid="stMain"] { color:#172b45; }
-.stApp input, .stApp textarea, .stApp [data-baseweb="select"] *,
+.stApp input, .stApp textarea,
 .stApp [data-testid="stNumberInput"] *, .stApp [data-testid="stTextInput"] * { color:#172b45 !important; }
+/* Pairwise comparison selectbox: its closed control is charcoal, so its value must be white. */
+.stApp [data-baseweb="select"] [role="combobox"],
+.stApp [data-baseweb="select"] [role="combobox"] *,
+.stApp [data-baseweb="select"] input,
+.stApp [data-baseweb="select"] span { 
+    color:#ffffff !important;
+    -webkit-text-fill-color:#ffffff !important;
+    opacity:1 !important;
+}
+/* Keep the opened dropdown menu readable with dark text on white. */
+.stApp [data-baseweb="popover"] *,
+.stApp ul[role="listbox"] *,
+.stApp li[role="option"] * {
+    color:#172b45 !important;
+    -webkit-text-fill-color:#172b45 !important;
+}
 .stApp [data-testid="stMetricValue"], .stApp [data-testid="stMetricLabel"] { color:#172b45 !important; }
 .stApp [data-testid="stDataFrame"] { --gdg-text-dark:#172b45; --gdg-text-medium:#263b55; --gdg-text-light:#42566f; }
 .stApp [data-testid="stDataFrame"] [role="grid"] { color:#172b45 !important; }
