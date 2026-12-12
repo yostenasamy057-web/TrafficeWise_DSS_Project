@@ -134,7 +134,7 @@ def switch_points(X, w0, base):
                 r.update(First_top_change_weight=x, New_top_alt=newtop, Top_change_relative_to_baseline=x / b - 1,
                          Top_change_class="within +/-50% of baseline weight" if abs(x / b - 1) <= EXPLORATORY_BAND else "exploratory (extreme)")
             else:
-                r.update(First_top_change_weight=np.nan, New_top_alt="none (A1 stays first across the scanned range)", Top_change_relative_to_baseline=np.nan, Top_change_class="no change in range")
+                r.update(First_top_change_weight=np.nan, New_top_alt=f"none ({base['top']} stays first across the scanned range)", Top_change_relative_to_baseline=np.nan, Top_change_class="no change in range")
             if order_hit:
                 a_, b_, neworder = order_hit
                 f = lambda t: _state(X, w0, j, t)[1] == base["order"]
