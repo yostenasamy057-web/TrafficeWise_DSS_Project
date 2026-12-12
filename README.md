@@ -126,3 +126,60 @@ Stage 6 compares SHA-256 fingerprints of the Stage 5 CSVs with `results/stage6_r
 to prove Stage 5 was not changed. The comparison ignores line endings (Windows CRLF vs Linux LF) and floating-point noise below 1e-10 (numbers are compared to 10 decimals); any real change to a value, header or row is detected.
 If the fingerprint check fails, first look at the other Task 6.1 lines: if CC and the ranking still equal the approved values, only the
 fingerprint file is out of date, so delete `results/stage6_results_comparison/stage5_file_hashes.csv` (it is recreated on the next run).
+
+---
+
+## Dynamic backend API (for the interface developer)
+
+A UI-independent in-memory calculation API is available in `dynamic_backend.py`:
+
+```python
+from dynamic_backend import run_dss
+result = run_dss(decision_matrix=current_matrix_df, pairwise_matrix=current_ahp_df)
+```
+
+Call `run_dss(...)` when the user presses **Calculate**. It recalculates AHP, TOPSIS, Tasks 6.1-6.7, and chart-ready datasets from the current inputs without reading prior result CSVs or overwriting the approved baseline. See `BACKEND_INTEGRATION_GUIDE.md` for input contracts, return values, and examples.
+
+To test edited CSV inputs without a UI, edit the two templates in `data/editable_inputs/` and run:
+
+```powershell
+python run_dynamic.py
+```
+
+Dynamic outputs are isolated under `results/dynamic_run/`. The original baseline pipeline remains `python run_all.py`.
+
+
+---
+
+## Streamlit interface (TrafficWise)
+
+A Streamlit front end is provided in `app.py`. It uses the dynamic calculation API
+in `dynamic_backend.py`; it does not read the saved result CSVs for displayed
+calculations.
+
+Install dependencies and launch from this directory:
+
+```bash
+python -m venv .venv
+# Windows: .venv\\Scripts\\activate
+# macOS/Linux: source .venv/bin/activate
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+The interface includes Overview, Problem & Alternatives, Data & Inputs, AHP
+Analysis, TOPSIS Results, Sensitivity, and About pages. Users can edit the
+5x5 decision matrix and the ten approved upper-triangle AHP judgments. Selecting
+**Calculate current inputs** calls `run_dss(...)` and refreshes all dependent
+calculations. The interface warns when edits have not yet been recalculated.
+
+The application labels the dataset as a hypothetical Greater Cairo corridor
+scenario, not Alexandria field measurements. The recommendation is conditional
+on the current estimates and judgments.
+
+Note: `streamlit` is listed in `requirements.txt`. If the environment cannot
+access the package index, install it later in an internet-connected Python
+environment before launching the UI. The calculation backend and its tests do
+not require Streamlit.
+
+
