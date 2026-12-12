@@ -2,6 +2,30 @@
 import streamlit as st
 
 CSS = r"""
+/* Fix AHP Pairwise Selectbox readability */
+.stSelectbox [data-baseweb="select"] > div {
+    background-color: #FFFFFF !important;
+    border: 1px solid #CBD5E1 !important;
+}
+
+.stSelectbox [data-baseweb="select"] * {
+    color: #172B4D !important;
+}
+
+.stSelectbox [data-baseweb="popover"],
+[data-baseweb="popover"] [role="listbox"] {
+    background-color: #FFFFFF !important;
+}
+
+[data-baseweb="popover"] [role="option"] {
+    background-color: #FFFFFF !important;
+    color: #172B4D !important;
+}
+
+[data-baseweb="popover"] [role="option"]:hover {
+    background-color: #E6EEFB !important;
+    color: #0B3D91 !important;
+}
 <style>
 :root { --navy:#102b50; --navy2:#173d6b; --blue:#2864c8; --cyan:#27a9bd; --ink:#172b45; --muted:#68788d; --line:#e3eaf2; }
 .stApp { background:#f3f6fb; color:var(--ink); }
