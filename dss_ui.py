@@ -190,30 +190,51 @@ html body .stApp li[role="option"][aria-selected="true"] * {
     color: #102b50 !important;
     -webkit-text-fill-color: #102b50 !important;
 }
-/* Fix AHP Pairwise Selectbox readability */
-.stSelectbox [data-baseweb="select"] > div {
+/* AHP Pairwise Selectbox - Strong CSS Override */
+
+/* Closed selectbox */
+div[data-baseweb="select"] > div {
     background-color: #FFFFFF !important;
     border: 1px solid #CBD5E1 !important;
-}
-
-.stSelectbox [data-baseweb="select"] * {
     color: #172B4D !important;
 }
 
-.stSelectbox [data-baseweb="popover"],
-[data-baseweb="popover"] [role="listbox"] {
-    background-color: #FFFFFF !important;
+/* Selected value and text */
+div[data-baseweb="select"] span,
+div[data-baseweb="select"] div,
+div[data-baseweb="select"] input {
+    color: #172B4D !important;
+    -webkit-text-fill-color: #172B4D !important;
 }
 
-[data-baseweb="popover"] [role="option"] {
-    background-color: #FFFFFF !important;
+/* Dropdown arrow */
+div[data-baseweb="select"] svg {
+    fill: #172B4D !important;
     color: #172B4D !important;
 }
 
-[data-baseweb="popover"] [role="option"]:hover {
+/* Open dropdown menu */
+div[data-baseweb="popover"],
+div[data-baseweb="popover"] ul,
+div[data-baseweb="popover"] li,
+ul[role="listbox"] {
+    background-color: #FFFFFF !important;
+}
+
+/* Dropdown options */
+li[role="option"],
+div[role="option"] {
+    color: #172B4D !important;
+    -webkit-text-fill-color: #172B4D !important;
+    background-color: #FFFFFF !important;
+}
+
+/* Hover */
+li[role="option"]:hover,
+div[role="option"]:hover {
     background-color: #E6EEFB !important;
-    color: #0B3D91 !important;
 }
+
 </style>
 """
 
