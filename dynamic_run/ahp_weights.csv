@@ -1,0 +1,6 @@
+Criterion_ID,Criterion,Weight,Type
+C1,Implementation Cost,0.25985507246376816,Cost
+C2,Traffic Reduction,0.25985507246376816,Benefit
+C3,Travel Time,0.13826086956521738,Cost
+C4,Safety,0.25985507246376816,Benefit
+C5,CO2 Emission Reduction,0.08217391304347825,Benefit

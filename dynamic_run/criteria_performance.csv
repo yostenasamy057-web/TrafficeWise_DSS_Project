@@ -1,0 +1,26 @@
+Alt_ID,Alternative,Criterion_ID,Criterion,Unit,Type,Value,Rank_on_criterion,Best_value,Best_alt,Worst_value,Worst_alt,Gap_to_best,Range_position_0worst_1best,Label
+A1,Smart Traffic Lights,C1,Implementation Cost,EGP,Cost,25200000.0,3,17500000.0,A2,1250000000.0,A4,7700000.0,0.9937525354969574,Middle
+A2,Alternative Routes,C1,Implementation Cost,EGP,Cost,17500000.0,1,17500000.0,A2,1250000000.0,A4,0.0,1.0,Strength
+A3,Road Expansion,C1,Implementation Cost,EGP,Cost,211871069.18239,4,17500000.0,A2,1250000000.0,A4,194371069.18239,0.8422952785538418,Weakness
+A4,BRT-Based Dedicated Bus Lanes Package,C1,Implementation Cost,EGP,Cost,1250000000.0,5,17500000.0,A2,1250000000.0,A4,1232500000.0,0.0,Weakness
+A5,Smart Traffic Monitoring,C1,Implementation Cost,EGP,Cost,18691588.7850467,2,17500000.0,A2,1250000000.0,A4,1191588.7850467004,0.999033193683532,Strength
+A1,Smart Traffic Lights,C2,Traffic Reduction,% (fraction),Benefit,0.12,1,0.12,A1,0.04,A5,0.0,1.0,Strength
+A2,Alternative Routes,C2,Traffic Reduction,% (fraction),Benefit,0.08,3,0.12,A1,0.04,A5,0.039999999999999994,0.5000000000000001,Middle
+A3,Road Expansion,C2,Traffic Reduction,% (fraction),Benefit,0.05,4,0.12,A1,0.04,A5,0.06999999999999999,0.12500000000000006,Weakness
+A4,BRT-Based Dedicated Bus Lanes Package,C2,Traffic Reduction,% (fraction),Benefit,0.1,2,0.12,A1,0.04,A5,0.01999999999999999,0.7500000000000002,Strength
+A5,Smart Traffic Monitoring,C2,Traffic Reduction,% (fraction),Benefit,0.04,5,0.12,A1,0.04,A5,0.07999999999999999,0.0,Weakness
+A1,Smart Traffic Lights,C3,Travel Time,minutes,Cost,29.8,1,29.8,A1,34.0,A5,0.0,1.0,Strength
+A2,Alternative Routes,C3,Travel Time,minutes,Cost,32.2,3,29.8,A1,34.0,A5,2.400000000000002,0.428571428571428,Middle
+A3,Road Expansion,C3,Travel Time,minutes,Cost,32.9,4,29.8,A1,34.0,A5,3.099999999999998,0.2619047619047623,Weakness
+A4,BRT-Based Dedicated Bus Lanes Package,C3,Travel Time,minutes,Cost,31.9,2,29.8,A1,34.0,A5,2.099999999999998,0.5000000000000004,Strength
+A5,Smart Traffic Monitoring,C3,Travel Time,minutes,Cost,34.0,5,29.8,A1,34.0,A5,4.199999999999999,0.0,Weakness
+A1,Smart Traffic Lights,C4,Safety,score 1-10,Benefit,7.0,2,8.0,A4,4.0,A3,1.0,0.75,Strength
+A2,Alternative Routes,C4,Safety,score 1-10,Benefit,5.0,4,8.0,A4,4.0,A3,3.0,0.25,Weakness
+A3,Road Expansion,C4,Safety,score 1-10,Benefit,4.0,5,8.0,A4,4.0,A3,4.0,0.0,Weakness
+A4,BRT-Based Dedicated Bus Lanes Package,C4,Safety,score 1-10,Benefit,8.0,1,8.0,A4,4.0,A3,0.0,1.0,Strength
+A5,Smart Traffic Monitoring,C4,Safety,score 1-10,Benefit,7.0,2,8.0,A4,4.0,A3,1.0,0.75,Strength
+A1,Smart Traffic Lights,C5,CO2 Emission Reduction,% (fraction),Benefit,0.08,2,0.12,A4,0.0,A3,0.039999999999999994,0.6666666666666667,Strength
+A2,Alternative Routes,C5,CO2 Emission Reduction,% (fraction),Benefit,0.03,4,0.12,A4,0.0,A3,0.09,0.25,Weakness
+A3,Road Expansion,C5,CO2 Emission Reduction,% (fraction),Benefit,0.0,5,0.12,A4,0.0,A3,0.12,0.0,Weakness
+A4,BRT-Based Dedicated Bus Lanes Package,C5,CO2 Emission Reduction,% (fraction),Benefit,0.12,1,0.12,A4,0.0,A3,0.0,1.0,Strength
+A5,Smart Traffic Monitoring,C5,CO2 Emission Reduction,% (fraction),Benefit,0.04,3,0.12,A4,0.0,A3,0.07999999999999999,0.33333333333333337,Middle

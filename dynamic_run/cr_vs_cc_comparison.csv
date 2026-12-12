@@ -1,0 +1,12 @@
+Aspect,CR (AHP),CC (TOPSIS)
+Belongs to,AHP,TOPSIS
+Question it answers,Are my pairwise judgments consistent with each other?,How close is an alternative to the best possible and how far from the worst possible?
+What it measures,Quality of the judgments (a check on the AHP INPUT),Performance score of each alternative (the TOPSIS OUTPUT)
+Formula,"CR = CI / RI, with CI = (lambda_max - n) / (n - 1)",CC = S- / (S+ + S-)
+Data it uses,Only the pairwise comparison matrix and the Random Index,Decision matrix + AHP weights + criterion types
+How many values,One number for the whole judgment matrix,One number per alternative
+Range and good direction,0 or more; LOWER is better (0 = perfectly consistent),Between 0 and 1; HIGHER is better
+Decision rule,CR < 0.10 = acceptable consistency (rule of thumb),No pass/fail threshold; used to rank (highest = Rank 1)
+Depends on the other alternatives?,No (alternatives are not involved),Yes (A+ and A- are built from the alternatives being compared)
+What it cannot tell you,Whether the judgments are RIGHT (only that they do not contradict each other),Whether an alternative is good in absolute terms (only relative to the others in this matrix)
+Our project's value,"CR = 0.002226 (acceptable, below 0.10)",A1 = 0.9093; A2 = 0.7385; A3 = 0.5976; A4 = 0.3356; A5 = 0.6816

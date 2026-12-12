@@ -1,0 +1,65 @@
+{
+  "recommendation": {
+    "recommended_alternative_id": "A1",
+    "recommended_alternative": "Smart Traffic Lights",
+    "closeness_coefficient": 0.909288402481528,
+    "runner_up_id": "A2",
+    "runner_up": "Alternative Routes",
+    "margin_over_runner_up": 0.17077941056983925,
+    "ahp_consistency_ratio": 0.0022264268519654935,
+    "ahp_consistency_acceptable": true,
+    "scope_note": "Recommendation is conditional on the supplied decision matrix, pairwise judgments, and project assumptions; it is not a real-world forecast.",
+    "sensitivity_scenarios": 111,
+    "sensitivity_rank1_unchanged": 103,
+    "sensitivity_rank1_changed": 8
+  },
+  "ahp_consistency": {
+    "lambda_max": 5.009974392296805,
+    "CI": 0.002493598074201353,
+    "RI": 1.12,
+    "CR": 0.0022264268519654935,
+    "acceptable": true
+  },
+  "ranking": [
+    {
+      "Alternative_ID": "A1",
+      "Alternative": "Smart Traffic Lights",
+      "S_plus": 0.02826335176317343,
+      "S_minus": 0.2833103889309865,
+      "CC": 0.909288402481528,
+      "Rank": 1
+    },
+    {
+      "Alternative_ID": "A2",
+      "Alternative": "Alternative Routes",
+      "S_plus": 0.09196791242959451,
+      "S_minus": 0.2597379190708711,
+      "CC": 0.7385089919116887,
+      "Rank": 2
+    },
+    {
+      "Alternative_ID": "A5",
+      "Alternative": "Smart Traffic Monitoring",
+      "S_plus": 0.12097645927763627,
+      "S_minus": 0.25903059565410846,
+      "CC": 0.6816468070589754,
+      "Rank": 3
+    },
+    {
+      "Alternative_ID": "A3",
+      "Alternative": "Road Expansion",
+      "S_plus": 0.14351730521780828,
+      "S_minus": 0.21315511641617635,
+      "CC": 0.5976215246462622,
+      "Rank": 4
+    },
+    {
+      "Alternative_ID": "A4",
+      "Alternative": "BRT-Based Dedicated Bus Lanes Package",
+      "S_plus": 0.25407258181811126,
+      "S_minus": 0.12836260190184898,
+      "CC": 0.33564537826583196,
+      "Rank": 5
+    }
+  ]
+}
