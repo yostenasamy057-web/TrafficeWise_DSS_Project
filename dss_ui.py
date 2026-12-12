@@ -95,6 +95,42 @@ li[role="option"][aria-selected="true"] {
     color:#102b50 !important;
 }
 
+/* Pairwise comparison selectboxes — force readable dark text on light controls.
+   Streamlit/BaseWeb nests the visible value several levels below data-baseweb. */
+div[data-baseweb="select"] [role="combobox"],
+div[data-baseweb="select"] [role="combobox"] > div,
+div[data-baseweb="select"] [role="combobox"] div,
+div[data-baseweb="select"] [role="combobox"] input {
+    background-color:#ffffff !important;
+    color:#172b45 !important;
+    -webkit-text-fill-color:#172b45 !important;
+    opacity:1 !important;
+}
+div[data-baseweb="select"] [role="combobox"] {
+    border:1px solid #cbd6e4 !important;
+    border-radius:8px !important;
+}
+div[data-baseweb="select"] [role="combobox"] span,
+div[data-baseweb="select"] [role="combobox"] div,
+div[data-baseweb="select"] [role="combobox"] input {
+    color:#172b45 !important;
+    -webkit-text-fill-color:#172b45 !important;
+}
+div[data-baseweb="popover"] ul,
+div[data-baseweb="popover"] li,
+div[data-baseweb="popover"] li div,
+ul[role="listbox"],
+li[role="option"] {
+    background-color:#ffffff !important;
+    color:#172b45 !important;
+    -webkit-text-fill-color:#172b45 !important;
+}
+div[data-baseweb="popover"] li:hover,
+li[role="option"][aria-selected="true"] {
+    background-color:#eaf1fb !important;
+    color:#102b50 !important;
+}
+
 /* Sidebar has a dark background, but white metric cards need dark typography */
 section[data-testid="stSidebar"] [data-testid="stMetric"] {
     background:#ffffff !important;
